@@ -1,0 +1,156 @@
+
+
+body {
+  font-family: cursive;
+  
+}
+
+/* Header */
+header {
+  background-color: #fffafa;
+  padding: 2rem 1rem;
+  color: #2e2e2e;
+  font-family: 'Poppins', sans-serif;
+  padding-top: 5rem;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  max-width: 900px;
+  margin: auto;
+}
+
+.profile-pic {
+  width: 350px;
+  height: auto;
+  border-radius: 40%;
+  object-fit: cover;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.header-text h1 {
+  margin: 0;
+  font-family: 'Chewy', cursive; 
+  font-size: 2.5rem;
+}
+
+.header-text p {
+  margin: 0.3rem 0 0 0;
+  font-weight: 500;
+  font-size: 1.2rem;
+}
+
+/* Nav bar at top right */
+nav {
+  background-color: #fffafa;
+  display: flex;
+  justify-content: flex-end; 
+  gap: 20px;
+  padding: 1rem 2rem;
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 100%;
+  z-index: 10;
+}
+
+nav a {
+  color: #2e2e2e;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #ef4444; 
+}
+
+
+main {
+  padding-top: 80px;
+  max-width: 900px;
+  margin: auto;
+  padding: 2rem;
+}
+
+section {
+  background: white;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  border-left: 5px solid #ef4444;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+
+h2 {
+  color: #ef4444;
+}
+
+ul {
+  padding-left: 1.5rem;
+}
+
+a {
+  color: #ef4444;
+}
+
+.skills {
+  list-style: none;
+  padding-left: 0;
+  max-width: 400px;
+}
+
+.skills li {
+  margin-bottom: 1rem;
+  font-weight: 100;
+  position: relative;
+}
+
+.progress-bar {
+  height: 8px;
+  background-color: #a8c0ff;
+  border-radius: 5px;
+  margin-top: 5px;
+}
+
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, textarea {
+  padding: 0.8rem;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+button {
+  padding: 0.7rem;
+  background: #ff4081;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #e91e63;
+}
+
+footer {
+  background: #fffafa;
+  color: #2e2e2e;
+  text-align: center;
+  padding: 1rem;
+  border-top: 2px solid #2e2e2e;
+}
+
+
